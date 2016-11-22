@@ -20,6 +20,7 @@
 
 9. Navigate to the public folder in your craft code. e.g. C:\MAMP\htdocs\fmquizzing\craft\public and set it as the 
 document root.
+    - You can change the document root from the MAMP settings panel
 
 10. In the browser, go to localhost/phpMyAdmin and click on Databases
 
