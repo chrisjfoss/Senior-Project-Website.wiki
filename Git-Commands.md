@@ -9,7 +9,7 @@
 ## Push Changes to Repo ##
 1. git push
 
-    - If git says that it does not have a branch to push to, try git push --set-upstream origin FMQ-storynumber-storydescription instead
+    - Use git push --set-upstream origin FMQ-storynumber-storydescription if git says that it does not have an upstream
 
 ## Merge with develop ##
 1. git checkout FMQ-storynumber-storydescription
