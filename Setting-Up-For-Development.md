@@ -1,4 +1,4 @@
-# Setting Up A Local Copy #
+# Setting Up A Local Server #
 
 1. Make sure your local repository is up to date with develop
 
