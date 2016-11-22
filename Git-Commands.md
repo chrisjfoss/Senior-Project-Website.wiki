@@ -1,23 +1,23 @@
 # Helpful Git Commands #
 ## Create A New Branch ##
-git checkout develop
+1. git checkout develop
 
-git checkout -b FMQ-storynumber-storydescription
+2. git checkout -b FMQ-storynumber-storydescription
 
-git push --set-upstream origin FMQ-storynumber-storydescription
+3. git push --set-upstream origin FMQ-storynumber-storydescription
 
 ## Push Changes to Repo ##
-git push
+1. git push
 
 - If git says that it does not have a branch to push to, try git push --set-upstream origin FMQ-storynumber-storydescription instead
 
 ## Merge with develop ##
-git checkout FMQ-storynumber-storydescription
+1. git checkout FMQ-storynumber-storydescription
 
-git merge --no-ff develop
+2. git merge --no-ff develop
 
  - if you are pushing the changes to the online repo, then execute the following the two commands as well
 
-git checkout develop
+3. git checkout develop
 
-git push
+4. git push
